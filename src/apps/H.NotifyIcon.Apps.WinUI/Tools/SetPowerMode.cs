@@ -3,7 +3,7 @@ using System.Diagnostics;
 using System.Runtime.InteropServices;
 using Microsoft.Win32;
 
-namespace H.NotifyIcon.Apps;
+namespace PowerModeWinUI.Tools;
 
 
 class SetPowerMode
@@ -26,10 +26,10 @@ class SetPowerMode
     }
 
 
-    [DllImportAttribute("powrprof.dll", EntryPoint = "PowerSetActiveOverlayScheme")]
+    [DllImport("powrprof.dll", EntryPoint = "PowerSetActiveOverlayScheme")]
     public static extern uint PowerSetActiveOverlayScheme(Guid OverlaySchemeGuid);
 
-    [DllImportAttribute("powrprof.dll", EntryPoint = "PowerGetEffectiveOverlayScheme")]
+    [DllImport("powrprof.dll", EntryPoint = "PowerGetEffectiveOverlayScheme")]
     public static extern uint PowerGetEffectiveOverlayScheme(out Guid EffectiveOverlayGuid);
 }
 
